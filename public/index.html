@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jeff - Creative Developer & Designer Portfolio">
+    <title>Jeff | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+    
+    <nav class="navbar glass">
+        <div class="logo">Jeff.</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="Hi, I'm Jeff">Hi, I'm Jeff</h1>
+            <p class="subtitle">Creative Developer & Designer building digital experiences.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="assets/Jeff_CV.txt" download="Jeff_CV.txt" class="btn btn-outline">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    Download CV
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section glass-panel">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <div class="line"></div>
+        </div>
+        <p>I am a passionate software engineer with a deep interest in crafting pixel-perfect, interactive, and functional web applications. My focus is on delivering exceptional user experiences backed by robust, scalable code. I weave together design and technology to bring out-of-the-box ideas to life.</p>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="section-header">
+            <h2>My Skills</h2>
+            <div class="line"></div>
+        </div>
+        <div class="skills-container glass-panel">
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <div class="tech-stack large">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript (ES6+)</span>
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">Next.js</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Backend & Design</h3>
+                <div class="tech-stack large">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">UI/UX Design</span>
+                    <span class="tech-tag">Figma</span>
+                    <span class="tech-tag">Git</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="section-header">
+            <h2>Selected Works</h2>
+            <div class="line"></div>
+        </div>
+        <div class="project-grid" id="projectGrid">
+            <!-- Projects injected via JavaScript -->
+        </div>
+    </section>
+
+    <!-- ─── CONTACT SECTION ─── -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <div class="line"></div>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-info glass-panel">
+                <h3>Let's build something beautiful together.</h3>
+                <p>Have a project in mind or just want to say hello? Fill out the form and I'll get back to you as soon as possible.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>hello@jeff.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap glass-panel">
+                <div id="form-success" class="form-success hidden">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+                    <h3>Message Sent!</h3>
+                    <p id="success-msg">I'll get back to you soon.</p>
+                </div>
+
+                <div id="contact-form-container">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" autocomplete="name" />
+                        <span class="field-error" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" autocomplete="email" />
+                        <span class="field-error" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell me about your project..."></textarea>
+                        <span class="field-error" id="message-error"></span>
+                    </div>
+
+                    <div id="form-error" class="form-alert hidden"></div>
+
+                    <button class="btn btn-primary btn-send" id="send-btn" onclick="sendMessage()">
+                        <span id="btn-text">Send Message</span>
+                        <svg id="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        <svg id="btn-spinner" class="spinner hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10" stroke-dasharray="60" stroke-dashoffset="20"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="glass-panel text-center">
+            <p class="copyright">&copy; <span id="year"></span> Jeff. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
